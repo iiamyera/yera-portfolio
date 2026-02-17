@@ -1,0 +1,241 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yera — Builder</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+            background-color: #0d0d0d;
+            color: #d4d4d4;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .identity-section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 60px 0;
+        }
+
+        h1 {
+            font-size: 42px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 12px;
+            letter-spacing: -0.02em;
+        }
+
+        .identity-line {
+            font-size: 17px;
+            color: #888888;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .intro {
+            font-size: 16px;
+            color: #a8a8a8;
+            line-height: 1.7;
+            max-width: 480px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        h2 {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: #606060;
+            margin-bottom: 28px;
+            font-weight: 500;
+        }
+
+        .thinking-text {
+            font-size: 16px;
+            color: #a8a8a8;
+            line-height: 1.8;
+            max-width: 520px;
+        }
+
+        .experiments-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .experiment-card {
+            background-color: #1a1a1a;
+            border: 1px solid #262626;
+            border-radius: 10px;
+            padding: 22px 24px;
+            transition: all 0.25s ease;
+        }
+
+        .experiment-card:hover {
+            border-color: #3a3a3a;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+            transform: translateY(-1px);
+        }
+
+        .experiment-title {
+            font-size: 17px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 6px;
+        }
+
+        .experiment-description {
+            font-size: 14px;
+            color: #7a7a7a;
+            margin-bottom: 14px;
+            line-height: 1.5;
+        }
+
+        .experiment-link {
+            display: inline-block;
+            font-size: 14px;
+            color: #5c9eff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .experiment-link:hover {
+            color: #84b3ff;
+        }
+
+        .links-section {
+            padding: 90px 0;
+        }
+
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 14px;
+            margin-top: 36px;
+        }
+
+        .link-button {
+            display: block;
+            background-color: #1a1a1a;
+            border: 1px solid #262626;
+            border-radius: 10px;
+            padding: 18px;
+            text-align: center;
+            text-decoration: none;
+            color: #d4d4d4;
+            font-size: 15px;
+            font-weight: 500;
+            transition: all 0.25s ease;
+        }
+
+        .link-button:hover {
+            background-color: #202020;
+            border-color: #5c9eff;
+            box-shadow: 0 4px 14px rgba(92, 158, 255, 0.12);
+            transform: translateY(-1px);
+            color: #ffffff;
+        }
+
+        footer {
+            padding: 60px 0 70px;
+            text-align: center;
+        }
+
+        .footer-text {
+            font-size: 14px;
+            color: #606060;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 34px;
+            }
+
+            .identity-line {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 64px 0;
+            }
+
+            .links-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <section class="identity-section">
+            <h1>Yera</h1>
+            <p class="identity-line">Builder — Web3 / AI / Systems</p>
+            <p class="intro">I explore ideas, build small experiments, and document what works.</p>
+        </section>
+
+        <section>
+            <h2>Thinking</h2>
+            <p class="thinking-text">
+                I enjoy simplifying complex ideas into usable systems. My focus is Web3 tools, AI workflows, and practical experiments. I build, test, and share what I learn.
+            </p>
+        </section>
+
+        <section>
+            <h2>Selected Experiments</h2>
+            <div class="experiments-grid">
+                <div class="experiment-card">
+                    <h3 class="experiment-title">Portfolio Builder</h3>
+                    <p class="experiment-description">Simple personal page generator for creators.</p>
+                    <a href="#" class="experiment-link">View project →</a>
+                </div>
+                <div class="experiment-card">
+                    <h3 class="experiment-title">AI Workflow Notes</h3>
+                    <p class="experiment-description">Experiments documenting useful AI tools for builders.</p>
+                    <a href="#" class="experiment-link">View project →</a>
+                </div>
+                <div class="experiment-card">
+                    <h3 class="experiment-title">Web3 Research Threads</h3>
+                    <p class="experiment-description">Breakdowns of systems and protocols.</p>
+                    <a href="#" class="experiment-link">View project →</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="links-section">
+            <h2>Connect</h2>
+            <div class="links-grid">
+                <a href="https://twitter.com" class="link-button" target="_blank" rel="noopener noreferrer">X</a>
+                <a href="https://github.com" class="link-button" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://discord.com" class="link-button" target="_blank" rel="noopener noreferrer">Discord</a>
+                <a href="https://telegram.org" class="link-button" target="_blank" rel="noopener noreferrer">Telegram</a>
+                <a href="https://linkedin.com" class="link-button" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </section>
+
+        <footer>
+            <p class="footer-text">Built and maintained by Yera.</p>
+        </footer>
+    </div>
+</body>
+</html>
+```
